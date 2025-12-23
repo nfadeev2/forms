@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+  <h1>Регистрация на курс</h1>
+
+  <form class="form">
+
+    <div class="field">
+      <label for="name">Имя <span>*</span></label>
+      <input
+        id="name"
+        type="text"
+        placeholder="John"
+        minlength="3"
+        required
+      >
+      <small>Минимум 3 символа</small>
+    </div>
+
+    <div class="field">
+      <label for="email">Email <span>*</span></label>
+      <input
+        id="email"
+        type="email"
+        placeholder="Введите ваш email"
+        required
+      >
+      <small>Введите действительный email</small>
+    </div>
+
+    <div class="field">
+      <label for="phone">Телефон <span>*</span></label>
+      <input
+        id="phone"
+        type="tel"
+        placeholder="1234567890"
+        pattern="[0-9]{10}"
+        required
+      >
+      <small>10 цифр, например 1234567890</small>
+    </div>
+
+    <div class="field">
+      <label for="course">Выберите курс <span>*</span></label>
+      <select id="course" required>
+        <option value="">Выберите курс</option>
+        <option value="basic">Базовый</option>
+        <option value="pro">Профессиональный</option>
+      </select>
+      <small>Выберите подходящий курс</small>
+    </div>
+
+    <div class="field">
+      <label for="comment">Комментарий</label>
+      <textarea
+        id="comment"
+        maxlength="500"
+        placeholder="Расскажите о вашем опыте в фотографии (опционально)"
+      ></textarea>
+      <small>Опционально, до 500 символов</small>
+    </div>
+
+    <button type="submit">Зарегистрироваться</button>
+  </form>
+</main>
+
+</body>
+</html>
